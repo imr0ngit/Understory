@@ -1,0 +1,14 @@
+{
+  "name": "The Understory",
+  "short_name": "Understory",
+  "description": "A pixel fairy tale about the things we leave behind.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#07060b",
+  "theme_color": "#07060b",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

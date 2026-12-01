@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#07060b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="The Understory: a pixel fairy tale about the things we leave behind.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2307060b'/%3E%3Crect x='6' y='5' width='4' height='8' fill='%23e8dcc0'/%3E%3Crect x='6' y='2' width='4' height='3' fill='%23ffcf5c'/%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.svg">
+<title>THE UNDERSTORY</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="screen" width="360" height="640" aria-label="The Understory, a pixel art game"></canvas>
+  <script src="src/font.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/art.js"></script>
+  <script src="src/story.js"></script>
+  <script src="src/world.js"></script>
+  <script src="src/boss.js"></script>
+  <script src="src/game.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
