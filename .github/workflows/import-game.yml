@@ -1,0 +1,34 @@
+name: Import game
+
+on:
+  push:
+    paths:
+      - '.github/workflows/import-game.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the built game
+        run: |
+          set -e
+          base="https://the-understory-rd69ej-preview.freebuff.site"
+          mkdir -p public/src
+          for f in index.html style.css sw.js manifest.webmanifest icon.svg; do
+            curl -fsSL "$base/$f" -o "public/$f"
+          done
+          for f in font.js audio.js art.js story.js world.js boss.js game.js; do
+            curl -fsSL "$base/src/$f" -o "public/src/$f"
+          done
+      - name: Commit
+        run: |
+          git config user.name "Understory"
+          git config user.email "understory@users.noreply.github.com"
+          git add -A
+          git commit -m "Import the game build" || echo "nothing to commit"
+          git push
