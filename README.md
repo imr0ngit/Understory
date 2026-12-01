@@ -2,6 +2,8 @@
 
 A fantasy adventure about a girl exploring a mysterious underground world and confronting its forgotten secrets.
 
+**Play it:** <https://imr0ngit.github.io/Understory/>
+
 ## About
 
 Wren falls down the well behind her grandmother's house on a Tuesday, and finds a world underneath: a forest that grows upside down, a coat with no person in it, a village of little things, a warden with forty keys, and something enormous beneath the house that has been collecting everything children forget.
@@ -20,7 +22,7 @@ Explore the underground, meet unusual characters, uncover forgotten memories, an
 
 ## Play
 
-The game is plain HTML, CSS and JavaScript — no build step and no dependencies:
+Open <https://imr0ngit.github.io/Understory/> on a phone or a laptop. It is plain HTML, CSS and JavaScript, so it also runs from a local server with no build step and no dependencies:
 
 ```sh
 python3 -m http.server 3000 --directory public
